@@ -1,0 +1,7 @@
+Artificial Intelligence (AI) is not only changing the way we work, but also how we learn and create art. 
+For example, algorithms can compose music, generate paintings, and even write novels, 
+imitating human styles with remarkable accuracy. 
+A curious fact: modern AI systems can learn by playing video games, 
+outperforming human players without being explicitly taught the rules. 
+Some AI uses deep neural networks inspired by the human brain, 
+allowing them to recognize complex patterns in massive amounts of data. 
